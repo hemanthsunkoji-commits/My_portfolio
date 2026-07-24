@@ -19,11 +19,13 @@
     <!-- Navbar -->
     <nav>
 
-        <h2 class="logo">HC.</h2>
+        <h2 class="logo">HC</h2>
 
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certificates</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -36,7 +38,9 @@
 
     <img src="images/profile.jpg" alt="Hemanth Chary" class="profile">
 
-    <h1>Hemanth Chary</h1>
+    <h1>
+    Hi, I'm <span>Hemanth Chary</span>
+</h1>
 
     <p class="subtitle">
         <span id="typing"></span>
@@ -46,9 +50,36 @@
         Building intelligent AI solutions and creating modern web experiences.
     </p>
 
-    <a href="#about">
-        <button>About Me</button>
+    <div class="hero-buttons">
+
+    <a href="#projects">
+        <button>View Projects</button>
     </a>
+
+    <a href="#contact">
+        <button>Contact Me</button>
+    </a>
+
+</div>
+<div class="social-icons">
+
+    <a href="https://github.com/hemanthsunkoji-commits" target="_blank">
+        <i class="fa-brands fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/hemanth-sunkoji-018238320" target="_blank">
+        <i class="fa-brands fa-linkedin-in"></i>
+    </a>
+
+    <a href="mailto:hemanthsunkoji@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+    </a>
+
+    <a href="https://www.instagram.com/mrchary05" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+</div>
 
 </section>
 
@@ -85,19 +116,81 @@
         </div>
 
     </section>
+    <section id="education" class="hidden">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-container">
+
+        <div class="education-card">
+            <h3>🎓 B.Tech - Artificial Intelligence & Machine Learning</h3>
+            <p><strong>GITAM University</strong></p>
+            <p>2026 - Present</p>
+            <p>Currently pursuing B.Tech in AIML and building skills in AI, Python, Java, Web Development and Problem Solving.</p>
+        </div>
+
+        <div class="education-card">
+            <h3>🏫 Diploma</h3>
+            <p><strong>Electronics And Communication Engineering</strong></p>
+            <p>Completed before joining B.Tech.</p>
+        </div>
+
+    </div>
+
+</section>
+<section id="certifications" class="hidden">
+
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="certifications-container">
+
+        <div class="certificate-card">
+            <h3>🏆 Python Programming</h3>
+            <p>Currently Learning</p>
+            <button>Coming Soon</button>
+        </div>
+
+        <div class="certificate-card">
+            <h3>🤖 AI & Machine Learning</h3>
+            <p>Currently Learning</p>
+            <button>Coming Soon</button>
+        </div>
+
+        <div class="certificate-card">
+            <h3>🌐 Web Development</h3>
+            <p>Currently Learning</p>
+            <button>Coming Soon</button>
+        </div>
+
+    </div>
+
+</section>
    <section id="skills" class="hidden">
 
     <h2 class="section-title">My Skills</h2>
 
     <div class="skills-container">
 
-        <div class="skill-card">
-            <h3 class="skill-title">
-    <img src="images/icons/python.png" alt="Python Logo" class="skill-icon">
-    Python
-</h3>
-            <p>Learning Python for AI, Automation and Problem Solving.</p>
-        </div>
+    <div class="skill-card">
+
+    <div class="skill-header">
+        <h3 class="skill-title">
+            <img src="images/icons/python.png" alt="Python Logo" class="skill-icon">
+            Python
+        </h3>
+
+        <span>90%</span>
+    </div>
+
+    <div class="progress-bar">
+        <div class="progress python"></div>
+    </div>
+
+    <p>
+        Learning Python for AI, Automation and Problem Solving.
+    </p>
+
+</div>
 
         <div class="skill-card">
 
@@ -147,7 +240,7 @@
     </div>
 
 </section>
-<section id="projects">
+<section id="projects" class="hidden">
 
     <h2 class="section-title">Projects</h2>
 
@@ -158,9 +251,15 @@
 
                 <h3>🌐 Personal Portfolio</h3>
 
-            <p>
-                A modern Apple-inspired personal portfolio website built using HTML and CSS.
-            </p>
+           <p>
+    A responsive personal portfolio built using HTML, CSS and JavaScript with smooth animations, modern UI and mobile-friendly design.
+</p>
+
+<div class="tech-stack">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+</div>
 
             <div class="project-buttons">
 
@@ -211,7 +310,7 @@
     </div>
 
 </section>
-<section id="contact">
+<section id="contact" class="hidden">
 
     <h2 class="section-title">Contact Me</h2>
 
@@ -263,7 +362,7 @@
 
     <p>© 2026 Hemanth Chary. All Rights Reserved.</p>
 
-    <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+    <p>Built with using HTML, CSS & JavaScript</p>
 
 </footer>
 <script src="script.js"></script>

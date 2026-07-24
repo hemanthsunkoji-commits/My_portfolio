@@ -1,8 +1,6 @@
 const words = [
-    "AI & ML Engineering Student",
-    "Python Developer",
-    "Frontend Developer",
-    "Problem Solver"
+    "Passionate AI & Machine Learning Student",
+    "Building Modern Web Applications"
 ];
 
 let wordIndex = 0;
@@ -20,7 +18,7 @@ function typeEffect() {
 
         if (charIndex > currentWord.length) {
             isDeleting = true;
-            setTimeout(typeEffect, 1500);
+            setTimeout(typeEffect, 1800);
             return;
         }
     } else {
@@ -34,7 +32,7 @@ function typeEffect() {
         }
     }
 
-    setTimeout(typeEffect, isDeleting ? 60 : 120);
+    setTimeout(typeEffect, isDeleting ? 40 : 80);
 }
 
 typeEffect();
